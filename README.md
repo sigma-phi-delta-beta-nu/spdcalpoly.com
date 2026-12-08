@@ -30,7 +30,7 @@ npm run preview     # serve the built site locally
    │  ├─ officers.ts          # Elected + Appointed (real chapter titles)
    │  ├─ pledge-classes.ts    # Founding → Χ for the timeline
    │  ├─ brothers.ts          # placeholder roster
-   │  └─ rush.ts              # Winter Rush 2026 schedule + eligible majors
+   │  └─ rush.ts              # Winter Rush 2027 schedule + eligible majors
    ├─ components/
    │  ├─ Nav.astro, Footer.astro, BaseHead.astro, JsonLd.astro
    │  ├─ IconCard.astro, PledgeTimeline.astro, RushTimeline.astro

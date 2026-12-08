@@ -5,12 +5,12 @@ import { pledgeClasses } from "../data/pledge-classes";
   <!-- title -->
   <div class="flex items-end justify-between flex-wrap gap-4 mb-8">
     <div>
-      <p class="eyebrow text-crimson mb-2">Our Legacy of Brotherhood</p>
+      <p class="eyebrow text-crimson mb-2">Beta-Nu pledge classes</p>
       <h3 class="font-display text-3xl md:text-4xl text-ink leading-none">
-        <span class="headline-italic">Pledge classes</span> through the decades
+        <span class="headline-italic">Every class,</span> in order
       </h3>
     </div>
-    <p class="text-sm text-ink/60 max-w-sm">Each Greek letter marks a new generation of Beta-Nu brothers, from the founding class to the men joining today.</p>
+    <p class="text-sm text-ink/60 max-w-sm">Each new pledge class takes the next Greek letter. The newest class is at the end, in red.</p>
   </div>
 
   <!-- horizontal scroll rail -->
@@ -23,7 +23,7 @@ import { pledgeClasses } from "../data/pledge-classes";
             "flex h-12 w-12 items-center justify-center rounded-full border bg-ivory font-display text-lg",
             i === pledgeClasses.length - 1 ? "border-crimson text-crimson shadow-[0_0_0_2px_rgba(164,21,30,0.08)]" : "border-gold/50 text-gold-dim",
           ]}>{p.letter}</span>
-          <span class="mt-2 text-[0.65rem] tracking-[0.2em] uppercase text-ink/55 text-center">{p.name.split(" ")[0]}</span>
+          <span class="mt-2 text-[0.65rem] tracking-[0.2em] uppercase text-ink/55 text-center whitespace-nowrap">{p.name.split(" ")[0]}</span>
         </li>
       ))}
     </ol>

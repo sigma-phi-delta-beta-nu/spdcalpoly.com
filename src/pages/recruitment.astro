@@ -6,7 +6,7 @@ import FaqSection from "../components/FaqSection.astro";
 import CastleIcon from "../components/icons/CastleIcon.astro";
 import CompassIcon from "../components/icons/CompassIcon.astro";
 import Arrow from "../components/icons/Arrow.astro";
-import { eligibleMajors } from "../data/rush";
+import { eligibleMajors, rush } from "../data/rush";
 import { site } from "../data/site";
 
 const heroOne = "/img_2023/recruitment_one.jpg";
@@ -15,8 +15,8 @@ const heroThree = "/img_2023/alumni_one.JPG";
 ---
 
 <Base
-  title="Fall Rush 2026 — Sigma Phi Delta Beta-Nu (Cal Poly SLO)"
-  description="Fall Rush 2026 schedule for the Beta-Nu Chapter of Sigma Phi Delta at Cal Poly San Luis Obispo — what rush is, when each event is, and how to join."
+  title="Winter Rush 2027 | Sigma Phi Delta Beta-Nu (Cal Poly SLO)"
+  description="Winter Rush 2027 for the Beta-Nu Chapter of Sigma Phi Delta at Cal Poly San Luis Obispo runs February 1-6. When it is, who can rush, and how to reach the recruitment chairmen."
   current="/recruitment"
 >
   <RushEventsJsonLd />
@@ -30,12 +30,12 @@ const heroThree = "/img_2023/alumni_one.JPG";
     </div>
     <div class="relative z-10 h-full mx-auto max-w-[1440px] px-6 md:px-10 flex items-center">
       <div class="max-w-3xl">
-        <p class="eyebrow text-gold-soft rise-in">Recruitment · Week 2 of Fall Semester</p>
+        <p class="eyebrow text-gold-soft rise-in">Recruitment · {rush.dateRange}</p>
         <h1 class="headline text-ivory mt-5 text-[clamp(3rem,8vw,6.4rem)] rise-in delay-1">
-          Fall Rush <span class="headline-italic text-gold-soft">2026</span>
+          {rush.season} <span class="headline-italic text-gold-soft">{rush.year}</span>
         </h1>
         <p class="mt-6 max-w-xl text-ivory/85 text-lg leading-relaxed rise-in delay-2">
-          A week of events to meet the brotherhood: BBQ, sports, games, a professional night, and invite-only events for the next stage of recruitment.
+          Six days in February to meet the brothers. Four open nights first, then two invite-only days for the next round.
         </p>
       </div>
     </div>
@@ -48,12 +48,12 @@ const heroThree = "/img_2023/alumni_one.JPG";
         <div class="lg:col-span-4">
           <p class="eyebrow text-crimson mb-3">What is rush?</p>
           <h2 class="font-display text-4xl md:text-5xl text-ink leading-[1] tracking-tightest">
-            Five nights to find <span class="headline-italic">your fit.</span>
+            Four nights to find <span class="headline-italic">your fit.</span>
           </h2>
         </div>
         <div class="lg:col-span-7 lg:col-start-6 text-ink/80 leading-relaxed text-[1.02rem]">
-          <p>Fall Rush 2026 runs Monday, August 31 through Thursday, September 3, 2026 — Week 2 of Fall Semester — with each open event from 6 to 8 PM. There's no commitment to come: show up to any event, meet the brothers, and decide for yourself.</p>
-          <p class="mt-4">Monday is BBQ at NOMO, Tuesday is Sports Night at Doerr, Wednesday is Game Night at The Island, and Thursday is Professional Night at The Castle. Wednesday and Thursday meet at the PAC for rides. Friday and Saturday are invite-only.</p>
+          <p>Winter Rush 2027 runs Monday, February 1 through Saturday, February 6, 2027. Monday through Thursday are open nights. Coming doesn't commit you to anything. Show up to whichever nights you can, meet the brothers, and make up your own mind.</p>
+          <p class="mt-4">Friday and Saturday are invite-only. We'll post times and places for each night here once they're set. In past rushes the open nights have been a BBQ, a sports night, a game night, and a professional night with brothers and alumni.</p>
         </div>
       </div>
     </div>
@@ -74,14 +74,14 @@ const heroThree = "/img_2023/alumni_one.JPG";
           <div class="text-gold mb-4"><CompassIcon size={42} strokeWidth={1.2} /></div>
           <p class="eyebrow text-crimson mb-3">Eligibility</p>
           <h2 class="font-display text-4xl md:text-5xl text-ink leading-[1] tracking-tightest">
-            Our <span class="headline-italic">Standards.</span>
+            Our <span class="headline-italic">standards.</span>
           </h2>
-          <p class="mt-5 text-ink/75 leading-relaxed">Sigma Phi Delta is a professional fraternity of engineers. The original site lists these Cal Poly majors as eligible for recruitment.</p>
+          <p class="mt-5 text-ink/75 leading-relaxed">Sigma Phi Delta is a professional fraternity of engineers. You can rush if you're in one of these Cal Poly majors.</p>
         </div>
 
         <div class="lg:col-span-8">
           <div class="relative border border-ink/10 bg-ivory rounded-sm p-7 md:p-9">
-            <span class="absolute -top-3 left-7 px-3 bg-ivory eyebrow text-crimson">Eligible Majors</span>
+            <span class="absolute -top-3 left-7 px-3 bg-ivory eyebrow text-crimson">Eligible majors</span>
             <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-3 mt-2">
               {eligibleMajors.map((m) => (
                 <li class="flex items-start gap-3 text-ink/85">
@@ -109,12 +109,12 @@ const heroThree = "/img_2023/alumni_one.JPG";
         <div class="relative px-8 md:px-12 py-12 md:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
             <p class="eyebrow text-gold-soft mb-2">Questions?</p>
-            <p class="font-display text-2xl md:text-3xl">Reach our Recruitment Chairmen <span class="headline-italic text-gold-soft">— Carlo & Luke.</span></p>
+            <p class="font-display text-2xl md:text-3xl">Ask our recruitment chairmen, <span class="headline-italic text-gold-soft">Carlo and Luke.</span></p>
             <p class="mt-2 text-ivory/70">
               <a class="link-underline text-gold" href="mailto:recruitment.spd.calpoly@gmail.com">recruitment.spd.calpoly@gmail.com</a> &nbsp;·&nbsp; (206) 698-6998 &nbsp;·&nbsp; (707) 227-4535
             </p>
           </div>
-          <a class="btn btn-primary self-start md:self-auto" href="mailto:recruitment.spd.calpoly@gmail.com?subject=Interested%20in%20Rushing%20SPD">Sign Up to Rush <Arrow size={14} /></a>
+          <a class="btn btn-primary self-start md:self-auto" href="mailto:recruitment.spd.calpoly@gmail.com?subject=Interested%20in%20Rushing%20SPD">Sign up to rush <Arrow size={14} /></a>
         </div>
       </div>
     </div>

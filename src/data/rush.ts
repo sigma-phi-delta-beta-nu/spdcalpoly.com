@@ -1,4 +1,16 @@
-// Fall Rush 2026 — dates from the rush chair (week 2 of classes).
+// Winter Rush 2027: February 1-6, 2027 (Monday through Saturday).
+// Only the dates are confirmed so far. Event names, times and places stay
+// "TBA" until the rush chairs announce them; fill them in here when they do.
+export const rush = {
+  name: "Winter Rush 2027",
+  season: "Winter Rush",
+  year: "2027",
+  // Human-readable range used in copy across the site.
+  dateRange: "February 1-6, 2027",
+  openRange: "Monday, February 1 through Thursday, February 4",
+  inviteRange: "Friday, February 5 and Saturday, February 6",
+} as const;
+
 export type RushEvent = {
   day: string;
   dateLabel: string;
@@ -7,9 +19,9 @@ export type RushEvent = {
   location: string;
   description: string;
   icon: "grill" | "ball" | "cards" | "briefcase" | "lock";
-  // ISO 8601 start/end with the Pacific offset (PDT = -07:00 in Aug/Sep).
-  // Present on the open, scheduled events; omitted on the invite-only block
-  // whose time is TBD. Used to emit schema.org/Event JSON-LD.
+  // ISO 8601 date (no time while the schedule is TBA). Present on the open
+  // events; omitted on the invite-only block. Used to emit schema.org/Event
+  // JSON-LD.
   startDate?: string;
   endDate?: string;
 };
@@ -17,60 +29,60 @@ export type RushEvent = {
 export const rushEvents: RushEvent[] = [
   {
     day: "Monday",
-    dateLabel: "8/31",
-    title: "BBQ @ NOMO",
-    time: "6 - 8pm",
-    location: "NOMO",
+    dateLabel: "2/1",
+    title: "Open rush night",
+    time: "TBA",
+    location: "Details TBA",
     description:
-      "Free BBQ and a chance to meet brothers and get your questions answered.",
+      "First open night of rush. Come meet the brothers and ask whatever you want to know.",
     icon: "grill",
-    startDate: "2026-08-31T18:00:00-07:00",
-    endDate: "2026-08-31T20:00:00-07:00",
+    startDate: "2027-02-01",
+    endDate: "2027-02-01",
   },
   {
     day: "Tuesday",
-    dateLabel: "9/1",
-    title: "Sports Night @ DOERR",
-    time: "6 - 8pm",
-    location: "Doerr Field",
+    dateLabel: "2/2",
+    title: "Open rush night",
+    time: "TBA",
+    location: "Details TBA",
     description:
-      "Play games with the brothers and hang out in a relaxed setting.",
+      "Second open night. Anyone can come, and you don't need to have been there Monday.",
     icon: "ball",
-    startDate: "2026-09-01T18:00:00-07:00",
-    endDate: "2026-09-01T20:00:00-07:00",
+    startDate: "2027-02-02",
+    endDate: "2027-02-02",
   },
   {
     day: "Wednesday",
-    dateLabel: "9/2",
-    title: "Game Night @ The Island",
-    time: "6 - 8pm",
-    location: "Meet at PAC for rides",
+    dateLabel: "2/3",
+    title: "Open rush night",
+    time: "TBA",
+    location: "Details TBA",
     description:
-      "Meet at the PAC for rides, then play games and spend time at the fraternity house.",
+      "Third open night. Drop by, hang out with the brothers, and see if it feels like your crowd.",
     icon: "cards",
-    startDate: "2026-09-02T18:00:00-07:00",
-    endDate: "2026-09-02T20:00:00-07:00",
+    startDate: "2027-02-03",
+    endDate: "2027-02-03",
   },
   {
     day: "Thursday",
-    dateLabel: "9/3",
-    title: "Professional Night @ The Castle",
-    time: "6 - 8pm",
-    location: "Meet at PAC for rides",
+    dateLabel: "2/4",
+    title: "Open rush night",
+    time: "TBA",
+    location: "Details TBA",
     description:
-      "A career-fair-style night with brothers and alumni answering questions about classes, clubs, projects, internships, and full-time roles.",
+      "Last open night. In past rushes Thursday has been professional night, where brothers and alumni talk classes, projects and internships.",
     icon: "briefcase",
-    startDate: "2026-09-03T18:00:00-07:00",
-    endDate: "2026-09-03T20:00:00-07:00",
+    startDate: "2027-02-04",
+    endDate: "2027-02-04",
   },
   {
     day: "Friday & Saturday",
-    dateLabel: "9/4 – 9/5",
+    dateLabel: "2/5 & 2/6",
     title: "Invite-only",
     time: "TBD",
     location: "Private events",
     description:
-      "Invite-only events for the next stage of recruitment.",
+      "Invite-only events for the next round of recruitment.",
     icon: "lock",
   },
 ];
