@@ -7,13 +7,14 @@ import RetortIcon from "../components/icons/RetortIcon.astro";
 import ThunderboltIcon from "../components/icons/ThunderboltIcon.astro";
 import Arrow from "../components/icons/Arrow.astro";
 import { site } from "../data/site";
+import { rush } from "../data/rush";
 
 const heroImage = "/img_2023/camping_one.JPG";
 ---
 
 <Base
   title="Sigma Phi Delta at Cal Poly SLO | Engineering Fraternity"
-  description="The Beta-Nu Chapter of Sigma Phi Delta is Cal Poly San Luis Obispo's professional-social engineering fraternity, for engineering and computer science students. Winter Rush 2027 runs February 1-6."
+  description={`The Beta-Nu Chapter of Sigma Phi Delta is Cal Poly San Luis Obispo's professional-social engineering fraternity, for engineering and computer science students. ${rush.name} runs ${rush.dateRange}.`}
   current="/"
 >
   <!-- ============================================= HERO -->
@@ -90,7 +91,7 @@ const heroImage = "/img_2023/camping_one.JPG";
         <IconCard
           href="/brothers"
           label="Our brothers"
-          description="Every Beta-Nu brother by pledge class, plus the executive board."
+          description="Beta-Nu brothers by pledge class, plus the executive board."
         >
           <RetortIcon slot="icon" size={42} />
         </IconCard>
@@ -161,11 +162,11 @@ const heroImage = "/img_2023/camping_one.JPG";
         </div>
         <div class="relative px-8 md:px-14 py-14 md:py-16 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
           <div class="max-w-2xl">
-            <p class="eyebrow text-gold-soft mb-3">Winter Rush 2027 · February 1-6</p>
+            <p class="eyebrow text-gold-soft mb-3">{rush.name} · {rush.dateRange}</p>
             <h2 class="font-display text-4xl md:text-5xl text-ivory leading-[1.02]">
               Four open nights to meet <span class="headline-italic text-gold-soft">your future brothers.</span>
             </h2>
-            <p class="mt-4 text-ivory/90 max-w-xl">Open nights run Monday through Thursday, February 1-4. Friday and Saturday are invite-only. Times and places will go up on the recruitment page once they're set.</p>
+            <p class="mt-4 text-ivory/90 max-w-xl">Open nights run {rush.openRange}. Friday and Saturday are invite-only. Times and places will go up on the recruitment page once they're set.</p>
           </div>
           <a href="/recruitment" class="btn btn-ghost-ivory bg-ink/20 border-ivory/65 whitespace-nowrap self-start md:self-end">See the schedule <Arrow size={14} /></a>
         </div>

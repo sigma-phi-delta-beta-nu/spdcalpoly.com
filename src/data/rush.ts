@@ -79,7 +79,7 @@ export const rushEvents: RushEvent[] = [
     day: "Friday & Saturday",
     dateLabel: "2/5 & 2/6",
     title: "Invite-only",
-    time: "TBD",
+    time: "TBA",
     location: "Private events",
     description:
       "Invite-only events for the next round of recruitment.",
