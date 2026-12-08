@@ -7,7 +7,7 @@ export const recruitmentFaqs: Faq[] = [
   {
     question: "When is Sigma Phi Delta rush at Cal Poly San Luis Obispo?",
     answer:
-      "Winter Rush 2027 for the Beta-Nu Chapter of Sigma Phi Delta runs Monday, February 1 through Saturday, February 6, 2027. Monday through Thursday are open nights. Friday and Saturday are invite-only. Times and places for each night will be posted on the recruitment page once they're set. Coming to a rush event doesn't commit you to anything, so come to as many nights as you like and decide for yourself.",
+      "Winter Rush 2027 for the Beta-Nu Chapter of Sigma Phi Delta runs Monday, February 1 through Saturday, February 6, 2027. The open nights are Monday through Thursday, 6 to 8 PM: BBQ at NOMO (Mon), Sports Night at Doerr Field (Tue), Game Night at the fraternity house (Wed, meet at the PAC for rides), and Professional Night at The Castle (Thu, meet at the PAC). Friday and Saturday are invite-only. Coming to a rush event doesn't commit you to anything, so come to as many nights as you like and decide for yourself.",
   },
   {
     question: "Who can join Sigma Phi Delta? What majors are eligible?",

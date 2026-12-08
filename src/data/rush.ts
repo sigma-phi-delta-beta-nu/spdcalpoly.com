@@ -1,6 +1,5 @@
 // Winter Rush 2027: February 1-6, 2027 (Monday through Saturday).
-// Only the dates are confirmed so far. Event names, times and places stay
-// "TBA" until the rush chairs announce them; fill them in here when they do.
+// Same events, times and places as Fall Rush 2026, on the new dates.
 export const rush = {
   name: "Winter Rush 2027",
   season: "Winter Rush",
@@ -19,9 +18,9 @@ export type RushEvent = {
   location: string;
   description: string;
   icon: "grill" | "ball" | "cards" | "briefcase" | "lock";
-  // ISO 8601 date (no time while the schedule is TBA). Present on the open
-  // events; omitted on the invite-only block. Used to emit schema.org/Event
-  // JSON-LD.
+  // ISO 8601 start/end with the Pacific offset (PST = -08:00 in February).
+  // Present on the open, scheduled events; omitted on the invite-only block
+  // whose time is TBD. Used to emit schema.org/Event JSON-LD.
   startDate?: string;
   endDate?: string;
 };
@@ -30,56 +29,56 @@ export const rushEvents: RushEvent[] = [
   {
     day: "Monday",
     dateLabel: "2/1",
-    title: "Open rush night",
-    time: "TBA",
-    location: "Details TBA",
+    title: "BBQ @ NOMO",
+    time: "6 - 8pm",
+    location: "NOMO",
     description:
-      "First open night of rush. Come meet the brothers and ask whatever you want to know.",
+      "Free BBQ and a chance to meet brothers and get your questions answered.",
     icon: "grill",
-    startDate: "2027-02-01",
-    endDate: "2027-02-01",
+    startDate: "2027-02-01T18:00:00-08:00",
+    endDate: "2027-02-01T20:00:00-08:00",
   },
   {
     day: "Tuesday",
     dateLabel: "2/2",
-    title: "Open rush night",
-    time: "TBA",
-    location: "Details TBA",
+    title: "Sports Night @ DOERR",
+    time: "6 - 8pm",
+    location: "Doerr Field",
     description:
-      "Second open night. Anyone can come, and you don't need to have been there Monday.",
+      "Play games with the brothers and hang out. Nothing serious.",
     icon: "ball",
-    startDate: "2027-02-02",
-    endDate: "2027-02-02",
+    startDate: "2027-02-02T18:00:00-08:00",
+    endDate: "2027-02-02T20:00:00-08:00",
   },
   {
     day: "Wednesday",
     dateLabel: "2/3",
-    title: "Open rush night",
-    time: "TBA",
-    location: "Details TBA",
+    title: "Game Night @ The Island",
+    time: "6 - 8pm",
+    location: "Meet at PAC for rides",
     description:
-      "Third open night. Drop by, hang out with the brothers, and see if it feels like your crowd.",
+      "Meet at the PAC for rides, then play games and hang out at the fraternity house.",
     icon: "cards",
-    startDate: "2027-02-03",
-    endDate: "2027-02-03",
+    startDate: "2027-02-03T18:00:00-08:00",
+    endDate: "2027-02-03T20:00:00-08:00",
   },
   {
     day: "Thursday",
     dateLabel: "2/4",
-    title: "Open rush night",
-    time: "TBA",
-    location: "Details TBA",
+    title: "Professional Night @ The Castle",
+    time: "6 - 8pm",
+    location: "Meet at PAC for rides",
     description:
-      "Last open night. In past rushes Thursday has been professional night, where brothers and alumni talk classes, projects and internships.",
+      "Set up like a career fair. Brothers and alumni answer your questions about classes, clubs, projects, internships, and full-time jobs.",
     icon: "briefcase",
-    startDate: "2027-02-04",
-    endDate: "2027-02-04",
+    startDate: "2027-02-04T18:00:00-08:00",
+    endDate: "2027-02-04T20:00:00-08:00",
   },
   {
     day: "Friday & Saturday",
     dateLabel: "2/5 & 2/6",
     title: "Invite-only",
-    time: "TBA",
+    time: "TBD",
     location: "Private events",
     description:
       "Invite-only events for the next round of recruitment.",

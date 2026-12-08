@@ -20,9 +20,7 @@ const events = rushEvents
     url: `${site.url}/recruitment`,
     location: {
       "@type": "Place",
-      // On-page location stays "Details TBA" until venues are announced;
-      // structured data gets the city instead of a placeholder venue name.
-      name: e.location.includes("TBA") ? site.shortUniversity : e.location,
+      name: e.location,
       address: {
         "@type": "PostalAddress",
         addressLocality: "San Luis Obispo",
