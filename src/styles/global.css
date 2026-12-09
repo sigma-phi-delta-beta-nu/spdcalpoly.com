@@ -56,8 +56,17 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--gold);
+    outline: 2px solid var(--crimson);
     outline-offset: 3px;
+  }
+  /* Gold on the dark surfaces, where crimson would disappear. */
+  header :focus-visible,
+  footer :focus-visible,
+  .hero-duotone :focus-visible,
+  .bg-ink :focus-visible,
+  .bg-crimson :focus-visible,
+  .rush-cta-panel :focus-visible {
+    outline-color: var(--gold-soft);
   }
 
   h1,
@@ -75,23 +84,6 @@
   letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--gold);
-}
-
-.hairline {
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(200, 169, 81, 0.5),
-    transparent
-  );
-}
-
-.divider-gold {
-  width: 48px;
-  height: 2px;
-  background: var(--gold);
-  display: inline-block;
 }
 
 .btn {
@@ -123,15 +115,6 @@
   transform: translateY(-2px);
   box-shadow: inset 0 -2px 0 var(--crimson-dark),
     0 30px 60px -28px rgba(164, 21, 30, 0.7);
-}
-.btn-ghost {
-  background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold);
-}
-.btn-ghost:hover {
-  background: rgba(200, 169, 81, 0.08);
-  color: var(--gold-soft);
 }
 .btn-ghost-ivory {
   background: transparent;
@@ -291,17 +274,6 @@
   animation: fadeIn 1.4s ease both;
 }
 
-/* ---------- Pledge-class timeline rail ---------- */
-.timeline-rail {
-  background: linear-gradient(
-    90deg,
-    rgba(200, 169, 81, 0) 0%,
-    rgba(200, 169, 81, 0.6) 8%,
-    rgba(200, 169, 81, 0.6) 92%,
-    rgba(200, 169, 81, 0) 100%
-  );
-}
-
 /* ---------- Nav underline animation ---------- */
 .nav-link {
   position: relative;
@@ -421,11 +393,11 @@
 .faq summary::-webkit-details-marker {
   display: none;
 }
-.faq summary h3 {
+.faq-q {
   transition: color 0.3s;
 }
-.faq summary:hover h3,
-.faq[open] summary h3 {
+.faq summary:hover .faq-q,
+.faq[open] .faq-q {
   color: var(--crimson);
 }
 .faq-mark-v {

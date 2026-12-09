@@ -2,10 +2,11 @@
 import { rushEvents } from "../data/rush";
 import RushIcon from "./icons/RushIcon.astro";
 ---
-<ol class="relative">
+<div class="relative">
   <!-- vertical rail -->
   <div class="hidden md:block absolute left-[112px] top-3 bottom-3 w-px bg-gold/40"></div>
 
+  <ol>
   {rushEvents.map((e) => (
     <li class="relative grid md:grid-cols-[112px_1fr] items-start gap-x-6 gap-y-2 py-3">
       <!-- date chip -->
@@ -31,4 +32,5 @@ import RushIcon from "./icons/RushIcon.astro";
       </div>
     </li>
   ))}
-</ol>
+  </ol>
+</div>

@@ -1,8 +1,8 @@
 ---
 // Visible recruitment Q&A + schema.org/FAQPage JSON-LD. The visible copy and
-// the structured data both come from src/data/faq.ts. Each question is an
-// <h3> inside a <details> summary, so the answers stay in the page for
-// readers and AI assistants but only open when someone asks.
+// the structured data both come from src/data/faq.ts. Each question is the
+// <summary> of a <details>, so the answers stay in the page for readers and
+// AI assistants but only open when someone asks.
 import { recruitmentFaqs } from "../data/faq";
 
 const faqPage = {
@@ -30,8 +30,8 @@ const faqPage = {
         {recruitmentFaqs.map((f) => (
           <details class="faq group">
             <summary class="flex items-center justify-between gap-6 py-5 cursor-pointer">
-              <h3 class="font-display text-xl text-ink leading-snug">{f.question}</h3>
-              <svg class="faq-mark shrink-0 text-gold-dim" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <span class="faq-q font-display text-xl text-ink leading-snug">{f.question}</span>
+              <svg class="shrink-0 text-gold-dim" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
                 <line x1="4" y1="12" x2="20" y2="12" />
                 <line class="faq-mark-v" x1="12" y1="4" x2="12" y2="20" />
               </svg>

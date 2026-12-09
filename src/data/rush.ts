@@ -6,7 +6,7 @@ export const rush = {
   year: "2027",
   // Human-readable range used in copy across the site.
   dateRange: "February 1-6, 2027",
-  // Same range without the year, for headings that already show it.
+  // Same range without the year, for use next to a name or heading that shows it.
   dates: "February 1-6",
   openRange: "Monday, February 1 through Thursday, February 4",
   inviteRange: "Friday, February 5 and Saturday, February 6",
