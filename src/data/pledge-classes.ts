@@ -32,4 +32,7 @@ export const pledgeClasses: PledgeClass[] = [
   { letter: "Χ", name: "Chi Class" },
   { letter: "Ψ", name: "Psi Class" },
   { letter: "Ω", name: "Omega Class" },
+  // Crossed November 15, 2026 (per the chapter's Instagram, @spd_slo).
+  // Members aren't on the roster yet, so /brothers skips the section.
+  { letter: "ΒΑ", name: "Beta-Alpha Class" },
 ];

@@ -1,6 +1,6 @@
 export const site = {
   name: "Sigma Phi Delta",
-  fullName: "Sigma Phi Delta — Beta-Nu Chapter",
+  fullName: "Sigma Phi Delta, Beta-Nu Chapter",
   chapter: "Beta-Nu Chapter",
   shortChapter: "Beta-Nu",
   university: "California Polytechnic State University, San Luis Obispo",
@@ -12,12 +12,12 @@ export const site = {
   // Bumped by hand whenever site content changes. Surfaced as `last_updated`
   // in the markdown mirrors / sitemap so AI agents see an honest date rather
   // than the build timestamp (which would always read as "today").
-  lastUpdated: "2026-07-03",
+  lastUpdated: "2026-12-08",
   motto: "Pro Bono Professionis",
   mottoTranslation: "For the Good of the Profession",
   tagline: "The Premier International Fraternity for Engineers",
   description:
-    "Sigma Phi Delta is the premier international fraternity of engineers. The Beta-Nu Chapter at Cal Poly San Luis Obispo upholds the traditions of its Brotherhood, passed down through the generations.",
+    "Sigma Phi Delta is the premier international fraternity of engineers. Its Beta-Nu Chapter at Cal Poly San Luis Obispo keeps the traditions each generation of brothers has passed to the next.",
   domain: "spdcalpoly.com",
   // SITE_URL env var lets us rebuild with localhost for local agent-readability
   // audits — the audit follows sitemap <loc> URLs out of the box, so the

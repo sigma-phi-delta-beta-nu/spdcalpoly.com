@@ -28,9 +28,9 @@ npm run preview     # serve the built site locally
    ├─ data/
    │  ├─ site.ts              # global constants (name, domain, motto, …)
    │  ├─ officers.ts          # Elected + Appointed (real chapter titles)
-   │  ├─ pledge-classes.ts    # Founding → Χ for the timeline
+   │  ├─ pledge-classes.ts    # Founding → ΒΑ for the timeline
    │  ├─ brothers.ts          # placeholder roster
-   │  └─ rush.ts              # Winter Rush 2026 schedule + eligible majors
+   │  └─ rush.ts              # Winter Rush 2027 schedule + eligible majors
    ├─ components/
    │  ├─ Nav.astro, Footer.astro, BaseHead.astro, JsonLd.astro
    │  ├─ IconCard.astro, PledgeTimeline.astro, RushTimeline.astro

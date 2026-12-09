@@ -1,16 +1,16 @@
 ---
-// schema.org/Event JSON-LD for each scheduled (non-invite-only) Fall Rush
+// schema.org/Event JSON-LD for each scheduled (non-invite-only) rush
 // event. Drives off src/data/rush.ts so the schedule and the structured data
 // can never drift. Helps AI Overviews answer "when is SPD rush at Cal Poly".
 import { site } from "../data/site";
-import { rushEvents } from "../data/rush";
+import { rush, rushEvents } from "../data/rush";
 
 const events = rushEvents
   .filter((e) => e.startDate && e.endDate)
   .map((e) => ({
     "@context": "https://schema.org",
     "@type": "Event",
-    name: `Sigma Phi Delta Fall Rush 2026 — ${e.title}`,
+    name: `Sigma Phi Delta ${rush.name}: ${e.title} (${e.day} ${e.dateLabel})`,
     description: e.description,
     startDate: e.startDate,
     endDate: e.endDate,
