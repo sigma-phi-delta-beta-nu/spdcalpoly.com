@@ -34,7 +34,7 @@ npm run preview     # serve the built site locally
    ├─ components/
    │  ├─ Nav.astro, Footer.astro, BaseHead.astro, JsonLd.astro
    │  ├─ IconCard.astro, PledgeTimeline.astro, RushTimeline.astro
-   │  ├─ BrotherCard.astro, OfficerTable.astro
+   │  ├─ BrotherCard.astro, OfficerList.astro
    │  └─ icons/  (Castle, Compass, Retort, Thunderbolt, …)
    ├─ layouts/Base.astro
    ├─ lib/page-markdown.ts    # markdown bodies for each page

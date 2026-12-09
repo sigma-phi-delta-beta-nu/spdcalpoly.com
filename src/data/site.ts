@@ -17,7 +17,7 @@ export const site = {
   mottoTranslation: "For the Good of the Profession",
   tagline: "The Premier International Fraternity for Engineers",
   description:
-    "Sigma Phi Delta is the premier international fraternity of engineers. Its Beta-Nu Chapter at Cal Poly San Luis Obispo keeps the traditions each generation of brothers has passed to the next.",
+    "Sigma Phi Delta is a professional-social fraternity for engineers, founded at the University of Southern California in 1924. Its Beta-Nu Chapter was chartered at Cal Poly San Luis Obispo in 1962.",
   domain: "spdcalpoly.com",
   // SITE_URL env var lets us rebuild with localhost for local agent-readability
   // audits — the audit follows sitemap <loc> URLs out of the box, so the

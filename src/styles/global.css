@@ -54,6 +54,26 @@
     background: var(--crimson);
     color: var(--ivory);
   }
+
+  :focus-visible {
+    outline: 2px solid var(--crimson);
+    outline-offset: 3px;
+  }
+  /* Gold on the dark surfaces, where crimson would disappear. */
+  header :focus-visible,
+  footer :focus-visible,
+  .hero-duotone :focus-visible,
+  .bg-ink :focus-visible,
+  .bg-crimson :focus-visible,
+  .rush-cta-panel :focus-visible {
+    outline-color: var(--gold-soft);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
 }
 
 /* ---------- Reusable elements ---------- */
@@ -64,23 +84,6 @@
   letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--gold);
-}
-
-.hairline {
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(200, 169, 81, 0.5),
-    transparent
-  );
-}
-
-.divider-gold {
-  width: 48px;
-  height: 2px;
-  background: var(--gold);
-  display: inline-block;
 }
 
 .btn {
@@ -112,15 +115,6 @@
   transform: translateY(-2px);
   box-shadow: inset 0 -2px 0 var(--crimson-dark),
     0 30px 60px -28px rgba(164, 21, 30, 0.7);
-}
-.btn-ghost {
-  background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold);
-}
-.btn-ghost:hover {
-  background: rgba(200, 169, 81, 0.08);
-  color: var(--gold-soft);
 }
 .btn-ghost-ivory {
   background: transparent;
@@ -263,23 +257,21 @@
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .rise-in {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 @keyframes fadeIn {
   from { opacity: 0; }
   to   { opacity: 1; }
 }
 .fade-in {
   animation: fadeIn 1.4s ease both;
-}
-
-/* ---------- Pledge-class timeline rail ---------- */
-.timeline-rail {
-  background: linear-gradient(
-    90deg,
-    rgba(200, 169, 81, 0) 0%,
-    rgba(200, 169, 81, 0.6) 8%,
-    rgba(200, 169, 81, 0.6) 92%,
-    rgba(200, 169, 81, 0) 100%
-  );
 }
 
 /* ---------- Nav underline animation ---------- */
@@ -377,42 +369,51 @@
   scrollbar-width: none;
 }
 
-/* ---------- Table tweaks ---------- */
-.officer-table {
-  border-collapse: separate;
-  border-spacing: 0;
-  width: 100%;
+/* ---------- Officer list ---------- */
+.officer-row {
+  transition: background-color 0.3s;
 }
-.officer-table thead th {
-  background: var(--crimson);
-  color: var(--ivory);
-  font-family: "Manrope", sans-serif;
-  font-weight: 700;
-  font-size: 0.7rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  padding: 0.85rem 1.1rem;
-  text-align: left;
-}
-.officer-table tbody td {
-  padding: 0.9rem 1.1rem;
-  border-bottom: 1px solid rgba(20, 20, 20, 0.07);
-  font-size: 0.95rem;
-}
-.officer-table tbody tr:nth-child(even) td {
-  background: rgba(244, 239, 228, 0.55);
-}
-.officer-table tbody tr:hover td {
+.officer-row:hover {
   background: rgba(200, 169, 81, 0.08);
 }
-.officer-table a {
+.officer-email {
   color: var(--crimson);
-  text-decoration: none;
-  border-bottom: 1px dotted rgba(164, 21, 30, 0.4);
+  text-decoration: underline dotted rgba(164, 21, 30, 0.4);
+  text-underline-offset: 4px;
 }
-.officer-table a:hover {
+.officer-email:hover {
   color: var(--crimson-deep);
-  border-bottom-color: var(--crimson-deep);
+  text-decoration-color: var(--crimson-deep);
+}
+
+/* ---------- FAQ disclosure ---------- */
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq-q {
+  transition: color 0.3s;
+}
+.faq summary:hover .faq-q,
+.faq[open] .faq-q {
+  color: var(--crimson);
+}
+.faq-mark-v {
+  transform-origin: center;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.faq[open] .faq-mark-v {
+  transform: scaleY(0);
+}
+
+/* ---------- Linked panels ---------- */
+.next-card .arrow {
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.next-card:hover .arrow {
+  transform: translateX(4px);
 }
 
 /* ---------- Underline link ---------- */
@@ -426,4 +427,8 @@
 }
 .link-underline:hover {
   background-size: 100% 2px;
+}
+/* On dark panels the rule under a gold link is gold, not crimson. */
+.link-underline-gold {
+  background-image: linear-gradient(var(--gold), var(--gold));
 }
