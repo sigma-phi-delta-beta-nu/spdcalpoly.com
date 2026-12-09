@@ -59,7 +59,7 @@ export const rushEvents: RushEvent[] = [
     time: "6 - 8pm",
     location: "Meet at PAC for rides",
     description:
-      "Meet at the PAC for rides, then play games and hang out at the fraternity house.",
+      "Meet at the PAC for rides, then play games and hang out at The Island.",
     icon: "cards",
     startDate: "2027-02-03T18:00:00-08:00",
     endDate: "2027-02-03T20:00:00-08:00",
