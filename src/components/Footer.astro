@@ -27,22 +27,18 @@ import SocialIcons from "./icons/SocialIcons.astro";
         </div>
       </div>
 
-      <!-- founded badge -->
-      <div class="md:col-span-2 flex md:justify-center">
-        <div class="hidden md:flex h-24 w-px bg-gold/35"></div>
-        <div class="md:hidden text-gold">
-          <span class="font-display text-xl">1924</span>
-        </div>
+      <!-- divider -->
+      <div class="hidden md:flex md:col-span-2 justify-center">
+        <div class="h-24 w-px bg-gold/35"></div>
       </div>
 
       <!-- contact -->
       <div class="md:col-span-5">
-        <a href={`mailto:${site.email}`} class="font-display text-xl text-gold link-underline">{site.email}</a>
+        <a href={`mailto:${site.email}`} class="font-display text-xl text-gold link-underline link-underline-gold">{site.email}</a>
         <p class="text-xs text-ivory/65 mt-3 tracking-[0.2em] uppercase">{site.name} · {site.chapter}<br/>{site.shortUniversity}</p>
         <div class="mt-5 flex items-center gap-8 text-gold">
-          <a href={site.social.instagram} aria-label="Instagram" class="hover:text-gold transition-colors" target="_blank" rel="noopener"><SocialIcons name="instagram" /></a>
-          <a href={site.social.facebook} aria-label="Facebook" class="hover:text-gold transition-colors" target="_blank" rel="noopener"><SocialIcons name="facebook" /></a>
-          <a href={`mailto:${site.email}`} aria-label="Email" class="hover:text-gold transition-colors"><SocialIcons name="mail" /></a>
+          <a href={site.social.instagram} aria-label="Instagram" class="hover:text-ivory transition-colors" target="_blank" rel="noopener"><SocialIcons name="instagram" /></a>
+          <a href={site.social.facebook} aria-label="Facebook" class="hover:text-ivory transition-colors" target="_blank" rel="noopener"><SocialIcons name="facebook" /></a>
         </div>
       </div>
     </div>

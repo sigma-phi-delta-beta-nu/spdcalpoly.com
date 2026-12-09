@@ -18,6 +18,9 @@ const classSections = pledgeClasses
   .filter((s) => s.members.length > 0);
 
 const totalBrothers = brothers.length;
+
+// The Founding Class has no Greek letter; it shows the castle mark instead.
+const isGreek = (letter: string) => /^[Α-Ω]+$/.test(letter);
 ---
 
 <Base
@@ -27,29 +30,27 @@ const totalBrothers = brothers.length;
   current="/brothers"
 >
   <!-- HEADER -->
-  <section class="relative pt-32 md:pt-40 pb-12 paper overflow-hidden">
+  <section class="relative pt-24 md:pt-32 pb-12 paper overflow-hidden">
     <div class="pointer-events-none absolute right-6 -top-6 text-gold/15 hidden md:block">
       <CastleIcon size={360} strokeWidth={0.8} />
     </div>
 
     <div class="relative mx-auto max-w-[1440px] px-6 md:px-10">
-      <p class="eyebrow text-crimson mb-3 rise-in">Members</p>
-      <h1 class="headline text-ink text-[clamp(3rem,8vw,6.4rem)] leading-[0.96] rise-in delay-1">
+      <h1 class="headline text-ink text-[clamp(3rem,8vw,6rem)] leading-[0.96] rise-in">
         The <span class="headline-italic text-crimson">Brotherhood</span>
       </h1>
-      <p class="mt-6 max-w-2xl text-ink/75 leading-relaxed text-lg rise-in delay-2">
-        Sigma Phi Delta is a brotherhood built on excellence, integrity, and lifelong friendship. These are the men of the {site.chapter} at {site.shortUniversity}, from the executive board back to the Founding Class.
+      <p class="mt-6 max-w-2xl text-ink/75 leading-relaxed text-lg rise-in delay-1">
+        {totalBrothers} brothers of the {site.chapter}, by pledge class, oldest first.
       </p>
     </div>
   </section>
 
   <!-- EXECUTIVE BOARD -->
-  <section class="relative py-16 md:py-20">
+  <section class="relative py-12 md:py-16">
     <div class="mx-auto max-w-[1440px] px-6 md:px-10">
-      <div class="flex items-center gap-4 mb-6">
-        <h2 class="eyebrow text-crimson">Executive board</h2>
-        <span class="h-px flex-1 bg-crimson/30"></span>
-      </div>
+      <h2 class="font-display text-3xl md:text-4xl text-ink leading-none tracking-tightest mb-8">
+        Executive <span class="headline-italic">board</span>
+      </h2>
 
       <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
         {execHighlights.map((e) => (
@@ -64,24 +65,26 @@ const totalBrothers = brothers.length;
     </div>
   </section>
 
-  <section class="relative pb-28 space-y-14">
+  <!-- ROSTER -->
+  <section class="relative pt-8 pb-28">
     <div class="mx-auto max-w-[1440px] px-6 md:px-10">
-      <p class="max-w-3xl text-ink/65 leading-relaxed">
-        {totalBrothers} brothers of the {site.chapter}, listed by pledge class, oldest first.
-      </p>
-    </div>
-    {classSections.map((section) => (
-      <div class="mx-auto max-w-[1440px] px-6 md:px-10">
-        <div class="flex items-baseline gap-4 mb-6">
-          <h2 class="eyebrow text-crimson">{section.heading} &nbsp;·&nbsp; {section.letter}</h2>
-          <span class="h-px flex-1 bg-crimson/30"></span>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
-          {section.members.map((b) => (
-            <BrotherCard {...b} />
-          ))}
-        </div>
+      <div class="divide-y divide-ink/10 border-y border-ink/10">
+        {classSections.map((section) => (
+          <section class="grid lg:grid-cols-12 gap-x-10 gap-y-4 py-8">
+            <h2 class="lg:col-span-3 flex items-center gap-4">
+              <span class="flex w-10 justify-center font-display text-3xl leading-none text-gold-dim" aria-hidden="true">
+                {isGreek(section.letter) ? section.letter : <CastleIcon size={24} />}
+              </span>
+              <span class="font-display text-xl text-ink leading-none">{section.heading}</span>
+            </h2>
+            <ul class="lg:col-span-9 grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-2 text-ink/85">
+              {section.members.map((b) => (
+                <li>{b.name}</li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </div>
-    ))}
+    </div>
   </section>
 </Base>

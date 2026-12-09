@@ -1,0 +1,19 @@
+---
+import type { Officer } from "../data/officers";
+interface Props { rows: Officer[]; heading: string; }
+const { rows, heading } = Astro.props;
+---
+<div>
+  <h2 class="font-display text-3xl text-ink leading-none tracking-tightest pb-5 border-b-2 border-crimson">{heading}</h2>
+  <ul>
+    {rows.map((r) => (
+      <li class="officer-row grid sm:grid-cols-[1fr_auto] sm:items-center gap-x-6 gap-y-1.5 py-4 border-b border-ink/10">
+        <div class="min-w-0">
+          <p class="font-semibold text-ink leading-snug">{r.position}</p>
+          <p class="text-ink/70 leading-snug mt-0.5">{r.name}</p>
+        </div>
+        <a class="officer-email text-[0.95rem] break-all" href={`mailto:${r.email}`}>{r.email}</a>
+      </li>
+    ))}
+  </ul>
+</div>

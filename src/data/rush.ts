@@ -6,6 +6,8 @@ export const rush = {
   year: "2027",
   // Human-readable range used in copy across the site.
   dateRange: "February 1-6, 2027",
+  // Same range without the year, for headings that already show it.
+  dates: "February 1-6",
   openRange: "Monday, February 1 through Thursday, February 4",
   inviteRange: "Friday, February 5 and Saturday, February 6",
 } as const;
@@ -41,7 +43,7 @@ export const rushEvents: RushEvent[] = [
   {
     day: "Tuesday",
     dateLabel: "2/2",
-    title: "Sports Night @ DOERR",
+    title: "Sports Night @ Doerr Field",
     time: "6 - 8pm",
     location: "Doerr Field",
     description:
@@ -69,7 +71,7 @@ export const rushEvents: RushEvent[] = [
     time: "6 - 8pm",
     location: "Meet at PAC for rides",
     description:
-      "Set up like a career fair. Brothers and alumni answer your questions about classes, clubs, projects, internships, and full-time jobs.",
+      "Meet at the PAC for rides. Set up like a career fair. Brothers and alumni answer your questions about classes, clubs, projects, internships, and full-time jobs.",
     icon: "briefcase",
     startDate: "2027-02-04T18:00:00-08:00",
     endDate: "2027-02-04T20:00:00-08:00",
@@ -81,7 +83,7 @@ export const rushEvents: RushEvent[] = [
     time: "TBD",
     location: "Private events",
     description:
-      "Invite-only events for the next round of recruitment.",
+      "Events for the next round of recruitment.",
     icon: "lock",
   },
 ];

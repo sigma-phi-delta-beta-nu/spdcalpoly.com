@@ -4,10 +4,8 @@ import RushTimeline from "../components/RushTimeline.astro";
 import RushEventsJsonLd from "../components/RushEventsJsonLd.astro";
 import FaqSection from "../components/FaqSection.astro";
 import CastleIcon from "../components/icons/CastleIcon.astro";
-import CompassIcon from "../components/icons/CompassIcon.astro";
 import Arrow from "../components/icons/Arrow.astro";
 import { eligibleMajors, rush } from "../data/rush";
-import { site } from "../data/site";
 
 const heroOne = "/img_2023/recruitment_one.jpg";
 const heroTwo = "/img_2023/formal_three.jpg";
@@ -22,76 +20,56 @@ const heroThree = "/img_2023/alumni_one.JPG";
   <RushEventsJsonLd />
 
   <!-- HERO COLLAGE -->
-  <section class="relative isolate overflow-hidden h-[68vh] min-h-[520px] max-h-[760px]">
-    <div class="absolute inset-0 grid grid-cols-3 hero-duotone">
+  <section class="relative isolate overflow-hidden h-[60vh] min-h-[440px] max-h-[680px]">
+    <div class="absolute inset-0 grid grid-cols-1 md:grid-cols-3 hero-duotone">
       <img src={heroOne} alt="Brothers at recruitment" class="h-full w-full object-cover object-center" />
       <img src={heroTwo} alt="Brothers at formal" class="h-full w-full object-cover object-center hidden md:block" />
       <img src={heroThree} alt="Alumni event" class="h-full w-full object-cover object-center hidden md:block" />
     </div>
-    <div class="relative z-10 h-full mx-auto max-w-[1440px] px-6 md:px-10 flex items-center">
+    <div class="relative z-10 h-full mx-auto max-w-[1440px] px-6 md:px-10 flex items-end pb-12 md:pb-16">
       <div class="max-w-3xl">
-        <p class="eyebrow text-gold-soft rise-in">Recruitment · {rush.dateRange}</p>
-        <h1 class="headline text-ivory mt-5 text-[clamp(3rem,8vw,6.4rem)] rise-in delay-1">
-          {rush.season} <span class="headline-italic text-gold-soft">{rush.year}</span>
+        <h1 class="headline text-ivory text-[clamp(3rem,8vw,6rem)] rise-in">
+          {rush.season}<br /><span class="headline-italic text-gold-soft">{rush.year}</span>
         </h1>
-        <p class="mt-6 max-w-xl text-ivory/85 text-lg leading-relaxed rise-in delay-2">
-          Six days in February to meet the brothers. Four open nights first, then two invite-only days for the next round.
+        <p class="mt-6 max-w-xl text-ivory/90 text-lg leading-relaxed rise-in delay-1">
+          {rush.dates}. Four open nights, then two invite-only days.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- INTRO -->
+  <!-- SCHEDULE -->
   <section class="relative py-20 md:py-24">
     <div class="mx-auto max-w-[1440px] px-6 md:px-10">
-      <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         <div class="lg:col-span-4">
-          <p class="eyebrow text-crimson mb-3">What is rush?</p>
           <h2 class="font-display text-4xl md:text-5xl text-ink leading-[1] tracking-tightest">
-            Four nights to find <span class="headline-italic">your fit.</span>
+            The <span class="headline-italic">schedule</span>
           </h2>
+          <p class="mt-5 max-w-sm text-ink/75 leading-relaxed">Come to as many open nights as you like. Showing up doesn't commit you to anything.</p>
         </div>
-        <div class="lg:col-span-7 lg:col-start-6 text-ink/80 leading-relaxed text-[1.02rem]">
-          <p>Winter Rush 2027 runs Monday, February 1 through Saturday, February 6, 2027. Monday through Thursday are open nights, 6 to 8 PM each night. Coming doesn't commit you to anything. Show up to whichever nights you can, meet the brothers, and make up your own mind.</p>
-          <p class="mt-4">Monday is a BBQ at NOMO. Tuesday is Sports Night at Doerr. Wednesday is Game Night at The Island, and Thursday is Professional Night at The Castle. For Wednesday and Thursday, meet at the PAC and we'll drive you. Friday and Saturday are invite-only.</p>
+        <div class="lg:col-span-8">
+          <RushTimeline />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TIMELINE OF EVENTS -->
+  <!-- ELIGIBLE MAJORS -->
   <section class="relative paper py-20 md:py-24 border-y border-ink/5">
-    <div class="mx-auto max-w-[1280px] px-6 md:px-10">
-      <RushTimeline />
-    </div>
-  </section>
-
-  <!-- OUR STANDARDS -->
-  <section class="relative py-24 md:py-28">
     <div class="mx-auto max-w-[1440px] px-6 md:px-10">
-      <div class="grid lg:grid-cols-12 gap-10">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10">
         <div class="lg:col-span-4">
-          <div class="text-gold mb-4"><CompassIcon size={42} strokeWidth={1.2} /></div>
-          <p class="eyebrow text-crimson mb-3">Eligibility</p>
           <h2 class="font-display text-4xl md:text-5xl text-ink leading-[1] tracking-tightest">
-            Our <span class="headline-italic">standards.</span>
+            Eligible <span class="headline-italic">majors</span>
           </h2>
-          <p class="mt-5 text-ink/75 leading-relaxed">Sigma Phi Delta is a professional fraternity of engineers. These are the Cal Poly majors the chapter lists as eligible to rush.</p>
         </div>
 
-        <div class="lg:col-span-8">
-          <div class="relative border border-ink/10 bg-ivory rounded-sm p-7 md:p-9">
-            <span class="absolute -top-3 left-7 px-3 bg-ivory eyebrow text-crimson">Eligible majors</span>
-            <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-3 mt-2">
-              {eligibleMajors.map((m) => (
-                <li class="flex items-start gap-3 text-ink/85">
-                  <span class="mt-1.5 inline-block h-1.5 w-1.5 rounded-full bg-gold shrink-0"></span>
-                  <span>{m}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
+        <ul class="lg:col-span-8 grid sm:grid-cols-2 gap-x-10 text-ink/85 border-t border-ink/10">
+          {eligibleMajors.map((m) => (
+            <li class="py-3 border-b border-ink/10">{m}</li>
+          ))}
+        </ul>
       </div>
     </div>
   </section>
@@ -108,13 +86,14 @@ const heroThree = "/img_2023/alumni_one.JPG";
         </div>
         <div class="relative px-8 md:px-12 py-12 md:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
-            <p class="eyebrow text-gold-soft mb-2">Questions?</p>
             <p class="font-display text-2xl md:text-3xl">Ask our recruitment chairmen, <span class="headline-italic text-gold-soft">Carlo and Luke.</span></p>
-            <p class="mt-2 text-ivory/70">
-              <a class="link-underline text-gold" href="mailto:recruitment.spd.calpoly@gmail.com">recruitment.spd.calpoly@gmail.com</a> &nbsp;·&nbsp; (206) 698-6998 &nbsp;·&nbsp; (707) 227-4535
+            <p class="mt-3 text-ivory/75 flex flex-wrap gap-x-5 gap-y-1">
+              <a class="link-underline link-underline-gold text-gold" href="mailto:recruitment.spd.calpoly@gmail.com">recruitment.spd.calpoly@gmail.com</a>
+              <a class="hover:text-gold transition-colors" href="tel:+12066986998">(206) 698-6998</a>
+              <a class="hover:text-gold transition-colors" href="tel:+17072274535">(707) 227-4535</a>
             </p>
           </div>
-          <a class="btn btn-primary self-start md:self-auto" href="mailto:recruitment.spd.calpoly@gmail.com?subject=Interested%20in%20Rushing%20SPD">Sign up to rush <Arrow size={14} /></a>
+          <a class="btn btn-primary self-start md:self-auto whitespace-nowrap" href="mailto:recruitment.spd.calpoly@gmail.com?subject=Interested%20in%20Rushing%20SPD">Sign up to rush <Arrow size={14} /></a>
         </div>
       </div>
     </div>
