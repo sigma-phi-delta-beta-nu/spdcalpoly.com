@@ -22,6 +22,6 @@ export const recruitmentFaqs: Faq[] = [
   {
     question: "How do I contact Sigma Phi Delta about rushing?",
     answer:
-      "Email the Beta-Nu Chapter's recruitment chairmen, Carlo Delanni and Luke Wade, at recruitment.spd.calpoly@gmail.com, or call (206) 698-6998 or (707) 227-4535. Anything else about the chapter goes to spd.calpoly@gmail.com. We're also on Instagram (@spd_slo) and Facebook (facebook.com/spdslo).",
+      "Email the Beta-Nu Chapter's recruitment chairmen, Ethan Gateley and AJ (Arin Johar), at recruitment.spd.calpoly@gmail.com, or call (503) 516-0483 or (669) 353-3376. Anything else about the chapter goes to spd.calpoly@gmail.com. We're also on Instagram (@spd_slo) and Facebook (facebook.com/spdslo).",
   },
 ];

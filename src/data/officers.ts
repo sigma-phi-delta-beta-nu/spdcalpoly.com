@@ -13,7 +13,7 @@ export const elected: Officer[] = [
   { position: "Business Manager", name: "Sammy Paykel", email: "business.spd.calpoly@gmail.com" },
   { position: "Secretary", name: "Eric Dat Nguyen", email: "secretary.spd.calpoly@gmail.com" },
   { position: "Guide", name: "Nicolas Galzote", email: "guide.spd.calpoly@gmail.com" },
-  { position: "Recruitment Chairman", name: "Carlo Delanni & Luke Wade", email: "recruitment.spd.calpoly@gmail.com" },
+  { position: "Recruitment Chairman", name: "Ethan Gateley & AJ (Arin Johar)", email: "recruitment.spd.calpoly@gmail.com" },
   { position: "Sergeant-At-Arms", name: "Ethan Rezentes", email: "sergeant.spd.calpoly@gmail.com" },
 ];
 
