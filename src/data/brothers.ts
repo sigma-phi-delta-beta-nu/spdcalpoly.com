@@ -321,6 +321,16 @@ const rosterByClass: Record<string, RosterEntry[]> = {
     "William Fisher",
     "Wyatt Oates",
   ],
+  "Beta-Alpha Class": [
+    "Isaac Danemayer",
+    "Jordan Hershberg",
+    "Tim Haas",
+    "Noah Rodriguez",
+    "Arin Johar",
+    "Nicolas Fitzmaurice",
+    "Aidan Brocia",
+    "Hudson Hryniewicz",
+  ],
 };
 
 export const brothers: Brother[] = pledgeClasses.flatMap((p) =>
